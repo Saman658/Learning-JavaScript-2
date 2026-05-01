@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Methods</title>
+</head>
+<body>
+    <script>
+        // ================================
+// JAVASCRIPT STRING METHODS GUIDE
+// ================================
+
+// 1. length → string ki total characters count karta hai
+// Syntax: text.length
+
+let text = "Hello World";
+console.log(text.length); 
+
+
+
+// 2. toUpperCase() → poori string ko capital letters mein convert karta hai
+// Syntax: text.toUpperCase()
+console.log(text.toUpperCase()); 
+
+
+
+// 3. toLowerCase() → poori string ko small letters mein convert karta hai
+// Syntax: text.toLowerCase()
+console.log(text.toLowerCase()); 
+
+
+// 4. trim() → starting aur ending extra spaces remove karta hai
+// Syntax: text.trim()
+let name = "   Ali   ";
+console.log(name.trim()); 
+
+
+
+// 5. slice(start, end) → string ka part nikalta hai
+// Syntax: text.slice(start, end)
+console.log(text.slice(0, 5)); 
+
+
+
+// 6. substring(start, end) → slice jaisa hi hota hai (negative allow nahi karta)
+// Syntax: text.substring(start, end)
+console.log(text.substring(0, 5)); 
+
+
+
+// 7. replace(old, new) → kisi word ko replace karta hai
+// Syntax: text.replace(old, new)
+console.log(text.replace("World", "JavaScript")); 
+
+
+
+// 8. replaceAll() → saare matching words replace karta hai
+// Syntax: text.replaceAll(old, new)
+let msg = "apple apple apple";
+console.log(msg.replaceAll("apple", "mango"));
+
+
+
+// 9. concat() → do strings ko join karta hai
+// Syntax: a.concat(b)
+let a = "Hello";
+let b = "Student";
+console.log(a.concat(" ", b));
+
+
+
+
+
+
+// 10. indexOf() → kisi word/character ka position batata hai
+// Syntax: text.indexOf("word")
+console.log(text.indexOf("World"));
+
+
+
+// 11. includes() → check karta hai ke word exist karta hai ya nahi
+// Syntax: text.includes("word")
+
+console.log(text.includes("Hello"));
+
+
+
+// 12. split() → string ko array mein convert karta hai
+// Syntax: text.split(" ")
+let sentence = "I love JavaScript";
+console.log(sentence.split(" "));
+
+    </script>
+
+    
+
+</body>
+</html>
